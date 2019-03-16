@@ -1,3 +1,7 @@
+## 동작 절차
+1. config; 핀 포트 설정, 출력 조정
+1. command, status; 명령
+
 ## 입력
 * angle
 * speed

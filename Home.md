@@ -2,11 +2,24 @@
 1. config; 핀 포트 설정, 출력 조정
 1. command, status; 명령
 
-## 입력
-* angle
-* speed
+### config
+REQUEST
+`POST http://target/config`
+```
+{
+    "anglePin": 12,
+    "speedPin": 13
+}
+```
 
-### 예시
+RESPONSE
+```
+{
+    "result": 0,
+    "request": "config"
+}
+```
+### command
 `POST http://target/command`
 ```
 {
@@ -15,14 +28,28 @@
 }
 ```
 
-## 출력
-* status
-
-### 예시
-`GET http://target/status`
+RESPONSE
 ```
 {
-    "power": 1,
-    "motor": 0
+    "result": 0,
+    "request": "command"
+}
+```
+### status
+`GET http://target/status`
+
+RESPONSE
+```
+{
+    "result": 0,
+    "request": "status",
+    "status": {
+        "config": {
+            "anglePin": 12,
+            "speedPin": 13
+        },
+        "power": 1,
+        "motor": 0
+    }
 }
 ```

@@ -3,6 +3,7 @@
 * speed
 
 ### 예시
+`POST http://target/command`
 ```
 {
     "angle": 60,
@@ -14,6 +15,7 @@
 * status
 
 ### 예시
+`GET http://target/status`
 ```
 {
     "power": 1,
